@@ -1,0 +1,6 @@
+{
+  "name": "曜磚 — 經典打磚塊",
+  "description": "精緻的陶瓷琺瑯風格打磚塊遊戲，支援五道特色關卡、道具系統、連擊分數與鍵盤／滑鼠／觸控操作。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
